@@ -21,7 +21,7 @@ const stats = [
 export function ImpactStats() {
   return (
     <section className="w-full flex justify-center bg-white py-20 md:py-28">
-      <div className="w-full max-w-[1280px] px-6 md:px-12 flex flex-col md:flex-row items-start gap-12 md:gap-20">
+      <div className="w-full max-w-[1280px] px-4 sm:px-6 lg:px-12 flex flex-col md:flex-row items-start gap-12 md:gap-20">
         {/* Left: Label */}
         <div className="flex-shrink-0 md:w-64">
           <h2 className="font-heading text-2xl md:text-3xl font-bold text-gray-900 mb-3">

@@ -8,7 +8,7 @@ export function RecoveryPaths() {
         <h2 className="font-heading text-4xl font-bold mb-4 text-[#2c2621]">Guided Recovery Paths</h2>
         <p className="text-gray-600 mb-16">Flexible options to start your wellness journey today.</p>
         
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-5xl items-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 w-full max-w-5xl items-start">
           {/* Free Tier */}
           <div className="bg-[#faf7f2] rounded-3xl p-8 border border-transparent hover:border-[#e2d5c4] transition-all">
             <h3 className="text-lg font-semibold text-gray-500 mb-2">Free Guide</h3>
@@ -32,8 +32,8 @@ export function RecoveryPaths() {
           </div>
 
           {/* Most Popular Tier */}
-          <div className="bg-white rounded-3xl p-8 shadow-[0_20px_50px_rgb(0,0,0,0.06)] border-2 border-[#b26b24] relative transform scale-105 z-10">
-            <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#b26b24] text-white text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider">
+          <div className="bg-white rounded-3xl p-8 shadow-[0_20px_50px_rgb(0,0,0,0.08)] border-2 border-[#b26b24] relative z-10">
+            <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#b26b24] text-white text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider whitespace-nowrap">
               Most Popular
             </div>
             <h3 className="text-lg font-semibold text-gray-500 mb-2">30-Day PDF</h3>
@@ -57,7 +57,7 @@ export function RecoveryPaths() {
           </div>
 
           {/* 1-on-1 Tier */}
-          <div className="bg-white rounded-3xl p-8 border border-gray-200 hover:border-[#e2d5c4] transition-all">
+          <div className="bg-white rounded-3xl p-8 border border-gray-200 hover:border-[#e2d5c4] transition-all md:col-span-2 lg:col-span-1">
             <h3 className="text-lg font-semibold text-gray-500 mb-2">1-on-1 Session</h3>
             <div className="text-4xl font-bold mb-6 text-[#2c2621]">₹299</div>
             

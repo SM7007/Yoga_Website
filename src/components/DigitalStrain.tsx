@@ -33,12 +33,12 @@ const painPoints = [
 export function DigitalStrain() {
   return (
     <section className="w-full flex justify-center py-20 bg-[#faf7f2]">
-      <div className="w-full max-w-full px-8 flex flex-col items-center">
+      <div className="w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
         <h2 className="font-heading text-4xl font-bold mb-16 text-[#2c2621]">The Digital Strain</h2>
         
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full">
           {painPoints.map((item, index) => (
-            <div key={index} className="bg-white rounded-3xl p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] h-[254px] flex flex-col">
+            <div key={index} className="bg-white rounded-3xl p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] min-h-[220px] flex flex-col">
               <div className="mb-6 p-3 bg-[#fdfaf6] w-fit rounded-xl">
                 {item.icon}
               </div>
