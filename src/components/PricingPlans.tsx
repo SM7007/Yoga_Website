@@ -19,7 +19,7 @@ const plans = [
     price: "₹9",
     features: ["Full Meditation Library", "Digital Habit Tracking", "Exclusive Live Q&A"],
     cta: "Get Access",
-    href: "#program",
+    href: "/nine-plan",
     highlight: true,
     badge: "Most Popular",
   },
@@ -30,7 +30,7 @@ const plans = [
     price: "₹299",
     features: ["Private 60m Consultation", "Customized Wellness Roadmap", "Priority 24/7 Email Support"],
     cta: "Book Now",
-    href: "/contact#book",
+    href: "/299page",
     highlight: false,
   },
 ];
