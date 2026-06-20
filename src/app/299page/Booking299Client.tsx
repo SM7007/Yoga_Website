@@ -77,7 +77,7 @@ function SessionHero() {
         <div className="relative flex justify-end">
           <div className="relative w-full max-w-[400px] aspect-[4/5] rounded-[2rem] overflow-hidden bg-[#78cdc7]">
             <div className="absolute inset-0 flex items-end justify-center">
-              <div className="w-full h-3/4 bg-black/10 absolute bottom-0" /> {/* Placeholder for image */}
+              <Image src="/images/299guide.png" alt="Mentorship Session" fill className="object-cover" />
             </div>
           </div>
           
