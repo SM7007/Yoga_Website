@@ -39,7 +39,7 @@ const pillars = [
 export function AncientWisdom() {
   return (
     <section className="w-full flex justify-center bg-white py-20 md:py-28">
-      <div className="w-full max-w-[1280px] px-6 md:px-12 flex flex-col items-center">
+      <div className="w-full max-w-[1280px] px-4 sm:px-6 lg:px-12 flex flex-col items-center">
         {/* Heading */}
         <h2 className="font-heading text-3xl md:text-4xl font-bold text-gray-900 text-center mb-4">
           Ancient wisdom. Modern problems.
@@ -49,7 +49,7 @@ export function AncientWisdom() {
         </p>
 
         {/* Cards grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 w-full">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full">
           {pillars.map((pillar) => (
             <div
               key={pillar.id}

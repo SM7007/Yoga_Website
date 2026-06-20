@@ -23,18 +23,18 @@ const blogPosts = [
 export function BlogPreview() {
   return (
     <section className="w-full flex justify-center py-20 bg-[#faf7f2]">
-      <div className="w-full max-w-full px-8">
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
+      <div className="w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-12">
           <div>
             <h2 className="font-heading text-3xl font-bold mb-2 text-[#2c2621]">Insights for Professionals</h2>
             <p className="text-gray-600 text-sm">Latest research on tech burnout and recovery.</p>
           </div>
-          <Link href="#blog" className="text-[#b26b24] font-medium hover:underline flex items-center gap-1 mt-4 md:mt-0 text-sm">
+          <Link href="#blog" className="text-[#b26b24] font-medium hover:underline flex items-center gap-1 mt-4 sm:mt-0 text-sm">
             View all posts <span aria-hidden="true">&rarr;</span>
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {blogPosts.map((post, index) => (
             <div key={index} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col h-full">
               <div className="relative h-48 w-full overflow-hidden bg-gray-100">
