@@ -398,14 +398,12 @@ function Testimonials() {
 export default function SessionClient() {
   return (
     <>
-      <Navbar />
-      <main className="flex flex-col w-full bg-white">
+            <main className="flex flex-col w-full bg-white">
         <SessionHero />
         <ProcessSection />
         <BookingSection />
         <Testimonials />
       </main>
-      <Footer />
-    </>
+          </>
   );
 }

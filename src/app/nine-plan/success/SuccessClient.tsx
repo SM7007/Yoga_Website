@@ -126,7 +126,7 @@ function UpsellSection() {
           </div>
 
           <Link
-            href="/299page"
+            href="/299-plan"
             className="inline-flex items-center justify-center bg-[#b26b24] hover:bg-[#8f551c] text-white font-bold text-base rounded-full px-8 py-3.5 transition-all duration-200 shadow-md w-fit mt-2 hover:scale-105 active:scale-95"
           >
             Book Now

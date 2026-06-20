@@ -1,16 +1,13 @@
 "use client";
 
 import React from "react";
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
-import { ContactForm } from "@/components/ContactForm";
-import { ContactSidebar } from "@/components/ContactSidebar";
+import { ContactForm } from "@/components/contact/ContactForm";
+import { ContactSidebar } from "@/components/contact/ContactSidebar";
 
 export default function ContactClient() {
   return (
     <>
-      <Navbar />
-      <main className="flex min-h-screen flex-col items-center w-full bg-white">
+            <main className="flex min-h-screen flex-col items-center w-full bg-white">
 
         {/* Header */}
         <section className="w-full flex justify-center pt-16 pb-12 bg-white">
@@ -37,7 +34,6 @@ export default function ContactClient() {
         </section>
 
       </main>
-      <Footer />
-    </>
+          </>
   );
 }

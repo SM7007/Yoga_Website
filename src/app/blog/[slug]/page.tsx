@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
-import { NewsletterCTA } from "@/components/NewsletterCTA";
+import { NewsletterCTA } from "@/components/blog/NewsletterCTA";
 
 export const metadata: Metadata = {
   title: "Blog | Prince Nandagopal – Yoga & Stress Reset",
@@ -13,8 +11,7 @@ export const metadata: Metadata = {
 export default function BlogDetailPage() {
   return (
     <>
-      <Navbar />
-      <main className="flex min-h-screen flex-col items-center w-full bg-white">
+            <main className="flex min-h-screen flex-col items-center w-full bg-white">
         <article className="w-full max-w-[780px] px-6 md:px-10 py-12 mx-auto">
 
           {/* Breadcrumb */}
@@ -33,7 +30,7 @@ export default function BlogDetailPage() {
           </p>
 
           {/* Hero image placeholder */}
-          <div className="w-full aspect-[16/8] bg-gray-100 rounded-2xl overflow-hidden mb-12 flex items-center justify-center">
+          <div className="relative w-full aspect-[16/8] bg-gray-100 rounded-2xl overflow-hidden mb-12 flex items-center justify-center">
             {/* Replace with: <Image src="/images/blog-detail.jpg" alt="Deep Focus" fill className="object-cover" /> */}
             <Image src="/images/ablog1.png" alt="Deep Focus" fill className="object-cover" />
           </div>
@@ -116,7 +113,6 @@ export default function BlogDetailPage() {
         />
 
       </main>
-      <Footer />
-    </>
+          </>
   );
 }

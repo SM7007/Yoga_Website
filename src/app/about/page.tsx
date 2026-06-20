@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
-import { AboutHero } from "@/components/AboutHero";
-import { WhyIStarted } from "@/components/WhyIStarted";
-import { AncientWisdom } from "@/components/AncientWisdom";
-import { YogaQuote } from "@/components/YogaQuote";
-import { ImpactStats } from "@/components/ImpactStats";
-import { AboutCTA } from "@/components/AboutCTA";
+import { AboutHero } from "@/components/about/AboutHero";
+import { WhyIStarted } from "@/components/about/WhyIStarted";
+import { AncientWisdom } from "@/components/about/AncientWisdom";
+import { YogaQuote } from "@/components/about/YogaQuote";
+import { ImpactStats } from "@/components/about/ImpactStats";
+import { AboutCTA } from "@/components/about/AboutCTA";
 
 export const metadata: Metadata = {
   title: "About | Prince Nandagopal – Yoga & Stress Reset",
@@ -17,8 +15,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <Navbar />
-      <main className="flex min-h-screen flex-col items-center w-full">
+            <main className="flex min-h-screen flex-col items-center w-full">
         <AboutHero />
         <WhyIStarted />
         <AncientWisdom />
@@ -26,7 +23,6 @@ export default function AboutPage() {
         <ImpactStats />
         <AboutCTA />
       </main>
-      <Footer />
-    </>
+          </>
   );
 }

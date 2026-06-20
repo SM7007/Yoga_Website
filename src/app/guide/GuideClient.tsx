@@ -2,8 +2,6 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
 
 export default function GuideClient() {
   const [email, setEmail] = useState("");
@@ -18,8 +16,7 @@ export default function GuideClient() {
 
   return (
     <>
-      <Navbar />
-      <main className="flex min-h-screen flex-col items-center w-full bg-[#fdfbf8]">
+            <main className="flex min-h-screen flex-col items-center w-full bg-[#fdfbf8]">
         <section className="w-full flex justify-center py-12 md:py-20">
           <div className="w-full max-w-[1200px] px-6 md:px-12 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
 
@@ -260,7 +257,6 @@ export default function GuideClient() {
           </div>
         </section>
       </main>
-      <Footer />
-    </>
+          </>
   );
 }

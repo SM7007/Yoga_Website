@@ -30,7 +30,7 @@ const plans = [
     price: "₹299",
     features: ["Private 60m Consultation", "Customized Wellness Roadmap", "Priority 24/7 Email Support"],
     cta: "Book Now",
-    href: "/299page",
+    href: "/299-plan",
     highlight: false,
   },
 ];

@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
-import { PricingPlans } from "@/components/PricingPlans";
-import { JourneySteps } from "@/components/JourneySteps";
-import { ServicesCTA } from "@/components/ServicesCTA";
+import { PricingPlans } from "@/components/services/PricingPlans";
+import { JourneySteps } from "@/components/services/JourneySteps";
+import { ServicesCTA } from "@/components/services/ServicesCTA";
 
 export const metadata: Metadata = {
   title: "Services | Prince Nandagopal – Yoga & Stress Reset",
@@ -13,13 +11,11 @@ export const metadata: Metadata = {
 export default function ServicesPage() {
   return (
     <>
-      <Navbar />
-      <main className="flex min-h-screen flex-col items-center w-full bg-[#f5f5f0]">
+            <main className="flex min-h-screen flex-col items-center w-full bg-[#f5f5f0]">
         <PricingPlans />
         <JourneySteps />
         <ServicesCTA />
       </main>
-      <Footer />
-    </>
+          </>
   );
 }

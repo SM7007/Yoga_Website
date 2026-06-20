@@ -3,9 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
-import { NewsletterCTA } from "@/components/NewsletterCTA";
+import { NewsletterCTA } from "@/components/blog/NewsletterCTA";
 
 const posts = [
   {
@@ -48,8 +46,7 @@ export default function BlogClient() {
 
   return (
     <>
-      <Navbar />
-      <main className="flex min-h-screen flex-col items-center w-full bg-white">
+            <main className="flex min-h-screen flex-col items-center w-full bg-white">
 
         {/* Header */}
         <section className="w-full flex justify-center pt-16 pb-6 bg-white">
@@ -120,7 +117,6 @@ export default function BlogClient() {
         />
 
       </main>
-      <Footer />
-    </>
+          </>
   );
 }
