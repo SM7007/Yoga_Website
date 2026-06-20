@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 export function WhyIStarted() {
   return (
@@ -12,16 +13,10 @@ export function WhyIStarted() {
         <div className="flex flex-col md:flex-row items-start gap-12 w-full">
           {/* Left: Founder image placeholder */}
           <div className="flex-shrink-0 w-full md:w-[320px]">
-            <div className="w-full aspect-[4/5] bg-gray-800 rounded-2xl overflow-hidden flex items-center justify-center">
+            <div className="w-full aspect-[4/5] bg-gray-800 rounded-2xl overflow-hidden flex items-center justify-center relative">
               {/* DROP YOUR FOUNDER PORTRAIT IMAGE HERE */}
               {/* Replace this div with: <Image src="/images/founder.png" alt="Prince Nandagopal" fill className="object-cover" /> */}
-              <div className="flex flex-col items-center gap-3 text-gray-500 select-none">
-                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1">
-                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
-                  <circle cx="12" cy="7" r="4" />
-                </svg>
-                <span className="text-sm">Founder photo here</span>
-              </div>
+              <Image src="/images/founder.png" alt="Prince Nandagopal" fill className="object-cover object-top" />
             </div>
           </div>
 

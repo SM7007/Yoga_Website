@@ -100,7 +100,7 @@ export function Navbar() {
               Free Guide
             </Link>
             <Link
-              href="/contact#book"
+              href="/299page"
               className="bg-brown hover:bg-brown-dark text-white px-5 xl:px-6 py-2.5 rounded-full transition-all duration-200 font-semibold hover:scale-105 active:scale-95 shadow-sm whitespace-nowrap text-sm"
             >
               Book Session ₹299
@@ -215,7 +215,7 @@ export function Navbar() {
               Free Guide
             </Link>
             <Link
-              href="/contact#book"
+              href="/299page"
               className="bg-brown hover:bg-brown-dark text-white px-8 py-3.5 rounded-full transition-colors font-semibold text-center w-full shadow-sm"
               onClick={closeMenu}
             >

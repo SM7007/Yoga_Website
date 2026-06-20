@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
@@ -90,16 +91,11 @@ export default function BlogClient() {
         {/* Posts Grid */}
         <section className="w-full flex justify-center pb-20 bg-white">
           <div className="w-full max-w-[1100px] px-6 md:px-10 grid grid-cols-1 md:grid-cols-2 gap-8">
-            {filtered.map((post) => (
+            {filtered.map((post, index) => (
               <article key={post.id} className="flex flex-col group cursor-pointer">
                 <div className="w-full aspect-[16/9] bg-gray-100 rounded-2xl overflow-hidden mb-5 flex items-center justify-center relative">
                   {/* Replace div below with <Image src={`/images/${post.id}.jpg`} alt={post.title} fill className="object-cover group-hover:scale-105 transition-transform duration-500" /> */}
-                  <div className="flex flex-col items-center gap-2 text-gray-400 select-none">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1">
-                      <rect x="3" y="3" width="18" height="18" rx="2" /><circle cx="8.5" cy="8.5" r="1.5" /><polyline points="21 15 16 10 5 21" />
-                    </svg>
-                    <span className="text-xs">Your image here</span>
-                  </div>
+                  <Image src={`/images/ablog${(index % 4) + 1}.png`} alt={post.title} fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
                   <span className={`absolute top-4 left-4 text-xs font-bold px-3 py-1 rounded-full ${post.tagColor}`}>
                     {post.tag}
                   </span>

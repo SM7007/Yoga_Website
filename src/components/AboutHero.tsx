@@ -1,5 +1,6 @@
 import Link from "next/link";
 import React from "react";
+import Image from "next/image";
 
 export function AboutHero() {
   return (
@@ -48,14 +49,7 @@ export function AboutHero() {
           <div className="w-full aspect-[4/5] max-w-[420px] bg-gray-900 rounded-2xl overflow-hidden flex items-center justify-center relative">
             {/* DROP YOUR HERO/MEDITATION IMAGE HERE */}
             {/* Replace this div with: <Image src="/images/about-hero.png" alt="Meditation" fill className="object-cover" /> */}
-            <div className="flex flex-col items-center gap-3 text-gray-600 select-none">
-              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1">
-                <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
-                <circle cx="8.5" cy="8.5" r="1.5" />
-                <polyline points="21 15 16 10 5 21" />
-              </svg>
-              <span className="text-sm text-gray-500">Your image here</span>
-            </div>
+            <Image src="/images/abouthero.png" alt="Meditation" fill className="object-cover" />
           </div>
 
           {/* Quote card overlay */}
