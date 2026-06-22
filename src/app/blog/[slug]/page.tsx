@@ -32,7 +32,7 @@ export default function BlogDetailPage() {
           {/* Hero image placeholder */}
           <div className="relative w-full aspect-[16/8] bg-gray-100 rounded-2xl overflow-hidden mb-12 flex items-center justify-center">
             {/* Replace with: <Image src="/images/blog-detail.jpg" alt="Deep Focus" fill className="object-cover" /> */}
-            <Image src="/images/ablog1.png" alt="Deep Focus" fill className="object-cover" />
+            <Image src="/images/ablog1.png" alt="Deep Focus" fill sizes="(max-width: 768px) 100vw, 780px" className="object-cover" />
           </div>
 
           {/* Sanskrit quote */}

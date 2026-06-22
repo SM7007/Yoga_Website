@@ -49,7 +49,7 @@ export function AboutHero() {
           <div className="w-full aspect-[4/5] max-w-[420px] bg-gray-900 rounded-2xl overflow-hidden flex items-center justify-center relative">
             {/* DROP YOUR HERO/MEDITATION IMAGE HERE */}
             {/* Replace this div with: <Image src="/images/about-hero.png" alt="Meditation" fill className="object-cover" /> */}
-            <Image src="/images/abouthero.png" alt="Meditation" fill className="object-cover" />
+            <Image src="/images/abouthero.png" alt="Meditation" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
           </div>
 
           {/* Quote card overlay */}

@@ -16,7 +16,7 @@ export function WhyIStarted() {
             <div className="w-full aspect-[4/5] bg-gray-800 rounded-2xl overflow-hidden flex items-center justify-center relative">
               {/* DROP YOUR FOUNDER PORTRAIT IMAGE HERE */}
               {/* Replace this div with: <Image src="/images/founder.png" alt="Prince Nandagopal" fill className="object-cover" /> */}
-              <Image src="/images/founder.png" alt="Prince Nandagopal" fill className="object-cover object-top" />
+              <Image src="/images/founder.png" alt="Prince Nandagopal" fill sizes="(max-width: 768px) 100vw, 320px" className="object-cover object-top" />
             </div>
           </div>
 

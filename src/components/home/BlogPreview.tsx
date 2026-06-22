@@ -37,7 +37,7 @@ export function BlogPreview() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {blogPosts.map((post, index) => (
             <div key={index} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col h-full">
-              <div className="relative h-48 w-full overflow-hidden bg-gray-100">
+              <div className="relative h-56 w-full overflow-hidden bg-gray-100">
                 <Image
                   src={post.image}
                   alt={post.title}

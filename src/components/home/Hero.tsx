@@ -11,6 +11,7 @@ export function Hero() {
           src="/images/hero.png"
           alt="Meditation background"
           fill
+          sizes="100vw"
           className="object-cover object-center opacity-60"
           priority
         />
