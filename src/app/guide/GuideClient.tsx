@@ -16,7 +16,7 @@ export default function GuideClient() {
 
   return (
     <>
-            <main className="flex min-h-screen flex-col items-center w-full bg-[#fdfbf8]">
+      <main className="flex min-h-screen flex-col items-center w-full bg-[#fdfbf8]">
         <section className="w-full flex justify-center py-12 md:py-20">
           <div className="w-full max-w-[1200px] px-6 md:px-12 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
 
@@ -191,10 +191,11 @@ export default function GuideClient() {
 
                     {/* Download button */}
                     <a
-                      href="#"
-                      onClick={(e) => e.preventDefault()}
-                      className="w-full border-2 border-brown text-brown hover:bg-brown hover:text-white py-4 rounded-full font-semibold text-sm transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center gap-2 mb-10 text-center"
+                      href="/guides/digital-wellness-yoga-guide.pdf"
+                      download="Digital-Wellness-Yoga-Guide.pdf"
+                      className="w-full bg-brown hover:bg-brown-dark text-white py-4 rounded-full font-semibold text-sm transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center gap-2 shadow-sm"
                     >
+                      Download Now
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="16"
@@ -204,9 +205,8 @@ export default function GuideClient() {
                         stroke="currentColor"
                         strokeWidth={2.5}
                       >
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3" />
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
                       </svg>
-                      Download Guide
                     </a>
 
                     {/* Divider line */}
@@ -257,6 +257,6 @@ export default function GuideClient() {
           </div>
         </section>
       </main>
-          </>
+    </>
   );
 }
