@@ -12,7 +12,7 @@ export default function BlogPage() {
 
   return (
     <>
-            <main className="flex min-h-screen flex-col items-center w-full bg-white">
+      <main className="flex min-h-screen flex-col items-center w-full bg-white">
 
         {/* Header */}
         <section className="w-full flex justify-center pt-16 pb-6 bg-white">
@@ -36,9 +36,8 @@ export default function BlogPage() {
                 <button
                   key={tab.key}
                   onClick={() => setActive(tab.key)}
-                  className={`px-5 py-2 rounded-full text-sm font-medium transition-all duration-200 ${
-                    active === tab.key ? "bg-brown text-white shadow-sm" : "bg-gray-100 text-gray-600 hover:bg-gray-200"
-                  }`}
+                  className={`px-5 py-2 rounded-full text-sm font-medium transition-all duration-200 ${active === tab.key ? "bg-brown text-white shadow-sm" : "bg-gray-100 text-gray-600 hover:bg-gray-200"
+                    }`}
                 >
                   {tab.label}
                 </button>
@@ -82,6 +81,6 @@ export default function BlogPage() {
         />
 
       </main>
-          </>
+    </>
   );
 }
