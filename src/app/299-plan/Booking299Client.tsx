@@ -2,8 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { Navbar } from "../../components/Navbar";
-import { Footer } from "../../components/Footer";
+
 
 /* ─────────────────────────────────────────
    Icons
@@ -80,7 +79,7 @@ function SessionHero() {
               <Image src="/images/299guide.png" alt="Mentorship Session" fill sizes="(max-width: 768px) 100vw, 400px" className="object-cover" />
             </div>
           </div>
-          
+
           {/* Floating Quote Badge */}
           <div className="absolute -bottom-6 -left-6 bg-[#e8c99a] p-5 rounded-xl shadow-lg max-w-[200px]">
             <div className="mb-2 w-4 h-4 opacity-70">
@@ -151,7 +150,7 @@ function BookingSection() {
     d.setDate(1);
     return d;
   });
-  
+
   const [selectedDate, setSelectedDate] = useState<Date | null>(() => {
     const d = new Date();
     d.setHours(0, 0, 0, 0);
@@ -210,10 +209,10 @@ function BookingSection() {
   }
 
   const times = ["09:00 AM", "11:30 AM", "02:00 PM", "04:30 PM"];
-  
-  const isSameDate = (d1: Date, d2: Date) => 
-    d1.getFullYear() === d2.getFullYear() && 
-    d1.getMonth() === d2.getMonth() && 
+
+  const isSameDate = (d1: Date, d2: Date) =>
+    d1.getFullYear() === d2.getFullYear() &&
+    d1.getMonth() === d2.getMonth() &&
     d1.getDate() === d2.getDate();
 
   const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -221,11 +220,11 @@ function BookingSection() {
   return (
     <section className="w-full bg-[#faf7f2] py-20 flex justify-center px-4 md:px-8">
       <div className="w-full max-w-[1000px] bg-white rounded-3xl shadow-sm border border-gray-100 overflow-hidden flex flex-col md:flex-row">
-        
+
         {/* Left Side: Details */}
         <div className="w-full md:w-1/3 bg-white p-6 md:p-10 flex flex-col gap-6 md:border-r border-gray-100">
           <div className="w-12 h-12 rounded-full bg-gray-900 overflow-hidden flex-shrink-0" />
-          
+
           <div>
             <p className="text-[10px] font-bold uppercase tracking-widest text-gray-500 mb-1">Prince Nandagopal</p>
             <h2 className="font-heading text-2xl font-bold text-[#1c1410]">1-on-1 Focus Session</h2>
@@ -261,7 +260,7 @@ function BookingSection() {
               {monthNames[currentMonth.getMonth()]} {currentMonth.getFullYear()}
             </h3>
             <div className="flex gap-2">
-              <button 
+              <button
                 onClick={prevMonth}
                 className="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center hover:bg-gray-200 transition active:scale-95"
               >
@@ -269,7 +268,7 @@ function BookingSection() {
                   <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
                 </svg>
               </button>
-              <button 
+              <button
                 onClick={nextMonth}
                 className="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center hover:bg-gray-200 transition active:scale-95"
               >
@@ -295,11 +294,10 @@ function BookingSection() {
                     <button
                       disabled={d.disabled}
                       onClick={() => !d.disabled && setSelectedDate(d.date)}
-                      className={`w-8 h-8 sm:w-10 sm:h-10 rounded-full flex items-center justify-center text-sm transition-all ${
-                        d.disabled || !d.currentMonth ? "text-gray-300 cursor-not-allowed font-normal" :
+                      className={`w-8 h-8 sm:w-10 sm:h-10 rounded-full flex items-center justify-center text-sm transition-all ${d.disabled || !d.currentMonth ? "text-gray-300 cursor-not-allowed font-normal" :
                         isSelected ? "bg-[#b26b24] text-white font-bold shadow-md" :
-                        "text-[#1c1410] hover:bg-gray-100 font-medium"
-                      }`}
+                          "text-[#1c1410] hover:bg-gray-100 font-medium"
+                        }`}
                     >
                       {d.date.getDate()}
                     </button>
@@ -322,12 +320,11 @@ function BookingSection() {
                   key={t}
                   disabled={!selectedDate}
                   onClick={() => setSelectedTime(t)}
-                  className={`px-4 md:px-6 py-2.5 rounded-lg text-sm font-medium transition-all border flex-1 sm:flex-none whitespace-nowrap ${
-                    !selectedDate ? "opacity-50 cursor-not-allowed border-gray-200" :
+                  className={`px-4 md:px-6 py-2.5 rounded-lg text-sm font-medium transition-all border flex-1 sm:flex-none whitespace-nowrap ${!selectedDate ? "opacity-50 cursor-not-allowed border-gray-200" :
                     selectedTime === t
                       ? "border-[#b26b24] bg-[#fdf4e9] text-[#b26b24]"
                       : "border-gray-200 text-gray-600 hover:border-gray-300 hover:bg-gray-50"
-                  }`}
+                    }`}
                 >
                   {t}
                 </button>
@@ -336,11 +333,11 @@ function BookingSection() {
           </div>
 
           {/* Checkout Button */}
-          <button 
+          <button
             disabled={!selectedDate || !selectedTime}
             className="w-full bg-[#b26b24] hover:bg-[#8f551c] text-white font-bold py-4 rounded-xl transition-all duration-200 mt-2 shadow-sm disabled:opacity-50 disabled:cursor-not-allowed"
           >
-            Book Session {selectedDate && selectedTime ? `on ${selectedDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'short'})} at ${selectedTime}` : ''}
+            Book Session {selectedDate && selectedTime ? `on ${selectedDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })} at ${selectedTime}` : ''}
           </button>
         </div>
       </div>
@@ -398,12 +395,12 @@ function Testimonials() {
 export default function SessionClient() {
   return (
     <>
-            <main className="flex flex-col w-full bg-white">
+      <main className="flex flex-col w-full bg-white">
         <SessionHero />
         <ProcessSection />
         <BookingSection />
         <Testimonials />
       </main>
-          </>
+    </>
   );
 }
